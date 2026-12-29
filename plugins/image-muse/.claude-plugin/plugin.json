@@ -1,6 +1,6 @@
 {
   "name": "image-muse",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "AI感を出さない画像・動画の生成を外部サービス（Meta の Muse Image・Muse Video など）に依頼するプラグイン。依頼前に必ず Fable（不可なら最新の Opus）でレビューし、履歴を残す。",
   "author": { "name": "Kishi-Satoshi" }
 }
