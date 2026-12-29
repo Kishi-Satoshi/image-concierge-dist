@@ -14,6 +14,7 @@ AIっぽさを強める決まり文句。
 - trending on artstation / award winning
 - epic / stunning / breathtaking / beautiful / perfect
 - flawless skin / perfect skin / glowing skin
+- 「美人」「美男美女」「美少女」「イケメン」「かわいい」「モデルのような」／ handsome / pretty / gorgeous / attractive / model-like（髪・表情・服・肌の様子で書く。`people-defaults.md` を参照）
 - 「美しい」「完璧な」「最高品質の」など、具体性のない褒め言葉
 
 ## 避ける要素（画像の依頼文では明示的に外す。動画では名前を出さず、望む状態で書く）
@@ -29,6 +30,7 @@ AIっぽさを強める決まり文句。
 
 ## 出来上がりの「見た目のNG」（確認用）
 
+- 依頼文に書いていない人物が写っている、人物の年代が依頼文と違う
 - 指の数・関節の向きがおかしい、手が溶けている
 - 文字の綴りが崩れている
 - 目の焦点や瞳の形が左右で違う
