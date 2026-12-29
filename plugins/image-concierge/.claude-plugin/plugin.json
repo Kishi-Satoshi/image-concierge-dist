@@ -1,6 +1,6 @@
 {
   "name": "image-concierge",
-  "version": "0.5.0",
-  "description": "要望を聞き、合う生成AI（meta.ai、muse.ai など）に画像や動画を頼み、できたものを並べて比べ、手直しまで進めるプラグイン。AI感の出ない、実際に撮ったような仕上がりを目指す。依頼文は送る前に必ず Fable（不可なら最新の Opus）でレビューし、履歴を残す。",
+  "version": "0.6.0",
+  "description": "要望を聞き、合う生成AI（meta.ai、OpenAI、muse.ai など）に画像や動画を頼み、できたものを並べて比べ、手直しまで進めるプラグイン。AI感の出ない、実際に撮ったような仕上がりを目指す。依頼文は送る前に必ず Fable（不可なら最新の Opus）でレビューし、履歴を残す。",
   "author": { "name": "Kishi-Satoshi" }
 }
