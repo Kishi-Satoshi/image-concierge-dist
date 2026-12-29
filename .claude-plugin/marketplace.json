@@ -1,0 +1,12 @@
+{
+  "name": "image-muse-dist",
+  "owner": { "name": "Kishi-Satoshi" },
+  "plugins": [
+    {
+      "name": "image-muse",
+      "source": "./plugins/image-muse",
+      "description": "AI感を出さない画像生成を外部サービス（Meta の Muse Image など）に依頼する。依頼前に必ず Fable（不可なら最新の Opus）でレビューし、履歴を残す。",
+      "version": "0.1.0"
+    }
+  ]
+}
