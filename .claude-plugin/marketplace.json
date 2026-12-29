@@ -1,13 +1,13 @@
 {
   "name": "image-concierge-dist",
-  "description": "画像・動画づくりを任せられるプラグイン image-concierge の配布元",
+  "description": "画像・動画・ナレーションづくりを任せられるプラグイン image-concierge の配布元",
   "owner": { "name": "Kishi-Satoshi" },
   "plugins": [
     {
       "name": "image-concierge",
       "source": "./plugins/image-concierge",
-      "description": "要望を聞き、合う生成AI（OpenAI、muse.ai、Gemini Omni、ElevenLabs、meta.ai など）に画像や動画を頼み、必要なら並べて比べ、手直しまで進めるプラグイン。AI感の出ない、実際に撮ったような仕上がりを目指す。依頼文は送る前に必ず Fable（不可なら最新の Opus）でレビューし、履歴を残す。",
-      "version": "0.8.0"
+      "description": "要望を聞き、合う生成AI（OpenAI、muse.ai、Gemini Omni、ElevenLabs、meta.ai など）に画像や動画、日本語ナレーションを頼み、必要なら並べて比べ、手直しまで進めるプラグイン。AI感の出ない、実際に撮ったような仕上がりを目指す。依頼文は送る前に必ず Fable（不可なら最新の Opus）でレビューし、履歴を残す。",
+      "version": "0.9.0"
     }
   ],
   "renames": { "image-muse": "image-concierge" }
