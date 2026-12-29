@@ -1,12 +1,14 @@
 {
-  "name": "image-muse-dist",
+  "name": "image-concierge-dist",
+  "description": "画像・動画づくりを任せられるプラグイン image-concierge の配布元",
   "owner": { "name": "Kishi-Satoshi" },
   "plugins": [
     {
-      "name": "image-muse",
-      "source": "./plugins/image-muse",
-      "description": "AI感を出さない画像・動画の生成を外部サービス（Meta の Muse Image・Muse Video など）に依頼する。依頼前に必ず Fable（不可なら最新の Opus）でレビューし、履歴を残す。",
-      "version": "0.4.0"
+      "name": "image-concierge",
+      "source": "./plugins/image-concierge",
+      "description": "要望を聞き、合う生成AI（meta.ai、muse.ai など）に画像や動画を頼み、できたものを並べて比べ、手直しまで進めるプラグイン。AI感の出ない、実際に撮ったような仕上がりを目指す。依頼文は送る前に必ず Fable（不可なら最新の Opus）でレビューし、履歴を残す。",
+      "version": "0.5.0"
     }
-  ]
+  ],
+  "renames": { "image-muse": "image-concierge" }
 }
